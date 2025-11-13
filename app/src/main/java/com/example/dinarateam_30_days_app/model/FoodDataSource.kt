@@ -1,7 +1,7 @@
 package com.example.dinarateam_30_days_app.model
 
 import com.example.dinarateam_30_days_app.R
-import com.example.foodapp.model.Food
+import com.example.dinarateam_30_days_app.model.Food
 
 object FoodDataSource {
     val foods = listOf(

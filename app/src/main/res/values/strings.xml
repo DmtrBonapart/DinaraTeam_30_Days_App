@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">ПП Календарь - 30 дней</string>
+    <string name="app_name">NatureFood Calendar</string>
 
     <!-- Неделя 1: Основы и детокс -->
     <string name="food1_name">День 1: Овощной бульон</string>

@@ -81,7 +81,7 @@ val Typography = Typography(
     bodyLarge = TextStyle(
         fontFamily = Podkova,
         fontWeight = FontWeight.Normal,
-        fontSize = 16.sp,
+        fontSize = 18.sp,
         lineHeight = 24.sp,
         letterSpacing = 0.15.sp
     ),
@@ -109,7 +109,7 @@ val Typography = Typography(
     labelMedium = TextStyle(
         fontFamily = Podkova,
         fontWeight = FontWeight.Medium,
-        fontSize = 12.sp,
+        fontSize = 14.sp,
         lineHeight = 16.sp,
         letterSpacing = 0.5.sp
     ),

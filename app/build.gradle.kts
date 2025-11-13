@@ -10,7 +10,7 @@ android {
 
     defaultConfig {
         applicationId = "com.example.dinarateam_30_days_app"
-        minSdk = 30
+        minSdk = 28
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
